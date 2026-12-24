@@ -1,0 +1,78 @@
+Create a file for drills and a file for dialogs - based on the exercise text you generated previously. I intend to transform those files into audio and use the text above to read along in the beginning.
+
+The files structure:
+
+```
+lang: de
+type: drill or dialog
+
+# exercise title and short description
+= example, if exists. Or a Muster
+- cue -> answer
+- cue -> answer
+- cue -> answer
+
+---
+= another muster, or another rule, but the same exercise
+- cue -> answer
+- cue -> answer
+- cue -> answer
+```
+
+
+
+Example:
+```
+lang: de
+type: drill
+
+# Übung 1: Einfache Substitutionsübung (Redemittel-Tausch). Ersetzen Sie nur das Redemittel. Achten Sie genau auf die Verbposition.
+= Ich bin der Meinung, --- Ich bin der Meinung, dass die Städte im Sommer immer wärmer werden.
+
+- Meiner Meinung nach … -> Meiner Meinung nach werden die Städte im Sommer immer wärmer.
+- Meiner Ansicht nach … -> Meiner Ansicht nach werden die Städte im Sommer immer wärmer.
+
+
+---
+# Übung 3: Inhalts-Substitution (Feste Struktur, neue Aussage). Bauen Sie die genannte Aussage in das jeweilige Redemittel ein.
+
+= A. Muster: Ich bin der Meinung, dass …
+- Öffentliche Verkehrsmittel sollten günstiger sein. -> Ich bin der Meinung, dass öffentliche Verkehrsmittel günstiger sein sollten.
+
+
+= B. Muster: Meiner Ansicht nach …
+- Die Mieten steigen in vielen Städten zu schnell. -> Meiner Ansicht nach steigen die Mieten in vielen Städten zu schnell.
+
+= C. Muster: Ich habe den Eindruck, dass …
+- Viele Menschen lesen heute weniger lange Texte. -> Ich habe den Eindruck, dass viele Menschen heute weniger lange Texte lesen.
+- Wir drehen uns in dieser Diskussion im Kreis. -> Ich habe den Eindruck, dass wir uns in dieser Diskussion im Kreis drehen.
+
+---
+# Übung 4: Verneinungs-Transformation (Positiv → Negativ)  Verneinen Sie den Satz auf natürliche Weise (im Hauptsatz oder im Nebensatz).
+
+- Ich bin der Meinung, dass das eine gute Idee ist. -> Ich bin nicht der Meinung, dass das eine gute Idee ist.
+
+etc.
+```
+
+
+```
+lang: de
+type: dialog
+
+# Dialog 1: dass-Clauses, Hedging & Clarification - all in German here!!!
+
+- Hat dir der Film gestern Abend gefallen?
+- Ich habe den Eindruck, dass der Anfang ziemlich langatmig war. [PAUSE]
+- Meinst du, das Ende hat es wieder ausgeglichen?
+- Ich bin nicht sicher, dass das Ende alles gerettet hat. Ich will damit sagen, dass die Figuren zu wenig Tiefe hatten. [PAUSE]
+- Also würdest du ihn nicht weiterempfehlen?
+- Ich glaube, er lohnt sich nur für Leute, die das Thema schon kennen. [PAUSE]
+
+---
+# Dialog 2: V2 Word Order, Pushback & Experience -  all in German here!!!
+- Meiner Meinung nach sollten wir die Reise um einen Tag verschieben.
+- Meiner Ansicht nach verlieren wir dadurch zu viel Zeit. [PAUSE]
+
+etc.
+```
