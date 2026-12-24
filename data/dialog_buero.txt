@@ -1,0 +1,19 @@
+lang: de
+type: dialog
+
+# Im Büro: Arbeit und Frust
+Ich habe mich über den Lärm beschwert.
+Hast du dich wirklich darüber beschwert? Und beim Vermieter?
+Ja, ich habe mich bei ihm beschwert.
+Gut. Die Mitarbeiter wehren sich ja auch gegen die Kürzungen.
+Stimmt, sie wehren sich dagegen. Aber ich warte noch auf meine Kollegin.
+Ich glaube, du wartest vergeblich auf sie — sie ist heute krank.
+
+---
+# Anruf beim Vermieter
+Guten Tag, ich rufe wegen des Lärms im Haus an.
+Worüber genau möchten Sie sich beschweren?
+Über die Baustelle. Die Arbeiter fangen schon um sechs Uhr an.
+Das kann ich gut verstehen. Ich werde mich darum kümmern.
+Vielen Dank. Kann ich bis Freitag mit einer Antwort rechnen?
+Ja, damit können Sie rechnen.
