@@ -1,0 +1,66 @@
+# FSI inspired pattern drills in Audio
+For now two types.
+  (1) (a) substitution, (b) transormation
+  (2) mini-dialogs
+
+
+# Task
+Creat a pyton script:
+- script reads the drill in text form from a file
+- generates audio track for FSI style exercise
+
+# Notes:
+- I am on Linux Mint
+- advise with a simple for the input text
+- output track is named as the input file, with a different extention
+- add constants for the pauses between phrases. So I can adjust them later. No need for the input arguments, just constants in seconds. Start with 1s for the drills and 0.5s for dialogs; 0.5s after sample exercise.
+- same with the voices: make them constants in the script
+- one voice for cue, another for answer
+- two voices in dialogs
+- context: I am learning German. Aspiring C1 level
+- I will want to use this script for other languages, like French and English
+
+# Examples of (1) drills
+## Structure:
+optional explanation
+Sample
+  Cue -> Answer
+  Cue -> Answer
+
+## 1)
+Präteritum → Perfekt
+  Ich nahm zwei Stück. → Ich habe zwei Stück genommen.
+
+## 2)
+Ich achte darauf, dass ich weniger Zucker esse.
+  mehr Wasser trinken → Ich achte darauf, dass ich mehr Wasser trinke.
+  früher schlafen gehen → Ich achte darauf, dass ich früher schlafen gehen.
+
+## 3)
+Pronominal Adverb / Pronoun
+Ich warte auf meine Kollegin.	Ich warte auf sie.
+  Ich habe mich über den Lärm beschwert. -> Ich habe mich darüber beschwert.
+  Ich habe mich beim Vermieter beschwert.	Ich habe mich bei ihm beschwert.
+  Wir machen uns Sorgen um die Zukunft.	Wir machen uns darum Sorgen.
+
+# Examples of (2) dialogs
+## Structure:
+optional explanation
+  A
+  B
+  A
+  B
+
+## 1) (note: I added "A" and "B" for clarity only, won't be in the future)
+At the Office (Work & Frustration)
+  A: Ich habe mich über den Lärm beschwert.
+  B: Hast du dich wirklich darüber beschwert? Und beim Vermieter?
+  A: Ja, ich habe mich bei ihm beschwert.
+  B: Gut. Die Mitarbeiter wehren sich ja auch gegen die Kürzungen.
+  A: Stimmt, sie wehren sich dagegen. Aber ich warte noch auf meine Kollegin.
+  B: Ich glaube, du wartest vergeblich auf sie — sie ist heute krank.
+
+
+# Final notes
+
+Before implementing ask me questions if needed.
