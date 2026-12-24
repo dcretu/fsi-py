@@ -1,0 +1,14 @@
+lang: de
+type: drill
+
+# Nebensatz mit "dass": das Verb steht am Ende
+= Ich achte darauf, dass ich weniger Zucker esse.
+mehr Wasser trinken -> Ich achte darauf, dass ich mehr Wasser trinke.
+früher schlafen gehen -> Ich achte darauf, dass ich früher schlafen gehe.
+
+---
+# Pronominaladverb oder Pronomen
+= Ich warte auf meine Kollegin. -> Ich warte auf sie.
+Ich habe mich über den Lärm beschwert. -> Ich habe mich darüber beschwert.
+Ich habe mich beim Vermieter beschwert. -> Ich habe mich bei ihm beschwert.
+Wir machen uns Sorgen um die Zukunft. -> Wir machen uns darum Sorgen.
