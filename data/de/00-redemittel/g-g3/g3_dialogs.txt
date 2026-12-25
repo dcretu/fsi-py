@@ -1,0 +1,24 @@
+lang: de
+type: dialog
+
+# Dialog 1: Präzisierung und Verständnisprüfung im Gespräch.
+- Ich finde, wir sollten den Fokus in den nächsten Wochen komplett ändern.
+- Ich bin nicht sicher, ob ich dich richtig verstanden habe. Meinst du, dass wir das aktuelle Thema abbrechen?
+- Nein, abbrechen nicht, aber wir setzen die Prioritäten falsch.
+- Ich habe dich nicht ganz verstanden. Kannst du ein Beispiel geben?
+- Wir verbringen zum Beispiel viel zu viel Zeit mit Kleinigkeiten, die kaum Wirkung haben.
+- Du sagtest vorhin, die Prioritäten seien falsch. Würdest du das bitte erklären? Welche Punkte sollten wir stattdessen vorziehen?
+- Vor allem die langfristige Planung. Wenn die Basis nicht stimmt, lohnt sich die Feinarbeit nicht.
+- Jetzt ist es klarer. Danke für die Erklärung.
+
+---
+# Dialog 2: Formelle Rückfrage und Konkretisierung.
+
+- Unser bisheriger Ansatz wird auf Dauer nicht mehr tragfähig sein.
+- Ich bin mir nicht sicher, ob ich Ihre Aussage korrekt erfasst habe. Meinen Sie, dass wir eine grundlegend neue Struktur brauchen?
+- Nicht unbedingt eine völlig neue Struktur, aber deutlich klarere Zuständigkeiten.
+- Wären Sie so freundlich, diesen Punkt etwas näher zu erläutern?
+- Momentan ist oft unklar, wer bei Konflikten die endgültige Entscheidung trifft.
+- Sie erwähnten vorhin, der Ansatz sei nicht tragfähig. Könnten Sie das an einem konkreten Beispiel veranschaulichen?
+- Ja, bei der letzten Verzögerung hat niemand die Verantwortung für die Abstimmung übernommen.
+- Vielen Dank, das macht den Handlungsbedarf sehr deutlich.

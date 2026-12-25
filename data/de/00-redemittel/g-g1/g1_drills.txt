@@ -1,0 +1,92 @@
+lang: de
+type: drill
+
+# Übung 1: Einfache Substitutionsübung (Redemittel-Tausch).
+= die Städte werden im Sommer immer wärmer.
+
+- Ich bin der Meinung ... -> Ich bin der Meinung, dass die Städte im Sommer immer wärmer werden.
+- Meiner Meinung nach … -> Meiner Meinung nach werden die Städte im Sommer immer wärmer.
+- Meiner Ansicht nach … -> Meiner Ansicht nach werden die Städte im Sommer immer wärmer.
+- Ich bin der Auffassung, dass … -> Ich bin der Auffassung, dass die Städte im Sommer immer wärmer werden.
+- Ich habe den Eindruck, dass … -> Ich habe den Eindruck, dass die Städte im Sommer immer wärmer werden.
+- Ich finde, dass … -> Ich finde, dass die Städte im Sommer immer wärmer werden.
+- Ich bin überzeugt, dass … -> Ich bin überzeugt, dass die Städte im Sommer immer wärmer werden.
+- Ich bin sicher, dass … -> Ich bin sicher, dass die Städte im Sommer immer wärmer werden.
+- Ich habe die Erfahrung gemacht, dass … -> Ich habe die Erfahrung gemacht, dass die Städte im Sommer immer wärmer werden.
+- Ich will damit sagen, dass … -> Ich will damit sagen, dass die Städte im Sommer immer wärmer werden.
+- Ich glaube, … -> Ich glaube, die Städte werden im Sommer immer wärmer.
+
+---
+# Übung 2: Wortstellungs-Transformation.
+
+- Ich bin der Meinung, dass wir mehr Zeit für Erholung brauchen. (Meiner Meinung nach …) -> Meiner Meinung nach brauchen wir mehr Zeit für Erholung.
+- Meiner Ansicht nach ist diese Entscheidung nicht richtig. (Ich bin der Auffassung, dass …) -> Ich bin der Auffassung, dass diese Entscheidung nicht richtig ist.
+- Ich glaube, es lohnt sich, früh anzufangen. (Ich bin überzeugt, dass …) -> Ich bin überzeugt, dass es sich lohnt, früh anzufangen.
+- Ich habe den Eindruck, dass sich die Situation bald beruhigt. (Meiner Ansicht nach …) -> Meiner Ansicht nach beruhigt sich die Situation bald.
+- Ich finde, man sollte regelmäßig Pausen machen. (Ich habe die Erfahrung gemacht, dass …) -> Ich habe die Erfahrung gemacht, dass man regelmäßig Pausen machen sollte.
+- Meiner Meinung nach müssen wir das Problem offen ansprechen. (Ich will damit sagen, dass …) -> Ich will damit sagen, dass wir das Problem offen ansprechen müssen.
+- Ich bin sicher, dass das Ergebnis morgen vorliegt. (Meiner Meinung nach …) -> Meiner Meinung nach liegt das Ergebnis morgen vor.
+- Ich finde, das Buch ist sehr gut geschrieben. (Ich bin der Meinung, dass …) -> Ich bin der Meinung, dass das Buch sehr gut geschrieben ist.
+
+---
+# Übung 3: Inhalts-Substitution (Feste Struktur, neue Aussage).
+
+= Muster A.: Ich bin der Meinung, dass …
+- Öffentliche Verkehrsmittel sollten günstiger sein. -> Ich bin der Meinung, dass öffentliche Verkehrsmittel günstiger sein sollten.
+- Ein gutes Gespräch löst viele Missverständnisse. -> Ich bin der Meinung, dass ein gutes Gespräch viele Missverständnisse löst.
+- Kinder lernen draußen oft mehr als im Klassenzimmer. -> Ich bin der Meinung, dass Kinder draußen oft mehr als im Klassenzimmer lernen.
+
+= Muster B.: Meiner Ansicht nach …
+- Die Mieten steigen in vielen Städten zu schnell. -> Meiner Ansicht nach steigen die Mieten in vielen Städten zu schnell.
+- Man kann ohne einen klaren Plan leicht Zeit verlieren. -> Meiner Ansicht nach kann man ohne einen klaren Plan leicht Zeit verlieren.
+- Diese Regelung hat mehr Nachteile als Vorteile. -> Meiner Ansicht nach hat diese Regelung mehr Nachteile als Vorteile.
+
+= Muster C.: Ich habe den Eindruck, dass …
+- Viele Menschen lesen heute weniger lange Texte. -> Ich habe den Eindruck, dass viele Menschen heute weniger lange Texte lesen.
+- Wir drehen uns in dieser Diskussion im Kreis. -> Ich habe den Eindruck, dass wir uns in dieser Diskussion im Kreis drehen.
+- Die Stimmung im Raum hat sich verbessert. -> Ich habe den Eindruck, dass sich die Stimmung im Raum verbessert hat.
+
+= Muster D.: Ich habe die Erfahrung gemacht, dass …
+- Geduld zahlt sich am Ende fast immer aus. -> Ich habe die Erfahrung gemacht, dass sich Geduld am Ende fast immer auszahlt.
+- Kurze, klare Sätze werden besser verstanden. -> Ich habe die Erfahrung gemacht, dass kurze, klare Sätze besser verstanden werden.
+- Ein Spaziergang hilft oft bei schwierigen Entscheidungen. -> Ich habe die Erfahrung gemacht, dass ein Spaziergang oft bei schwierigen Entscheidungen hilft.
+
+---
+# Übung 4: Verneinungs-Transformation (Positiv → Negativ).
+
+- Ich bin der Meinung, dass das eine gute Idee ist. -> Ich bin nicht der Meinung, dass das eine gute Idee ist.
+- Ich bin sicher, dass er heute noch anruft. -> Ich bin mir nicht sicher, ob er heute noch anruft.
+- Ich bin überzeugt, dass dieser Weg funktioniert. -> Ich bin nicht überzeugt, dass dieser Weg funktioniert.
+- Ich glaube, er hat das absichtlich gemacht. -> Ich glaube nicht, dass er das absichtlich gemacht hat.
+- Ich habe den Eindruck, dass alle zufrieden sind. -> Ich habe nicht den Eindruck, dass alle zufrieden sind.
+- Ich finde, das lohnt sich. -> Ich finde nicht, dass sich das lohnt.
+- Meiner Meinung nach reicht die Zeit aus. -> Meiner Meinung nach reicht die Zeit nicht aus.
+- Meiner Ansicht nach brauchen wir eine neue Lösung. -> Meiner Ansicht nach brauchen wir keine neue Lösung.
+- Ich will damit sagen, dass es einfach wird. -> Ich will damit nicht sagen, dass es einfach wird.
+
+---
+# Übung 5: Zeitformen-Transformation (Gegenwart → Vergangenheit).
+
+- Ich bin der Meinung, dass wir warten sollten. -> Ich war der Meinung, dass wir warten sollten.
+- Ich bin der Auffassung, dass der Plan gut ist. -> Ich war der Auffassung, dass der Plan gut war.
+- Ich habe den Eindruck, dass er müde ist. -> Ich hatte den Eindruck, dass er müde war.
+- Ich bin überzeugt, dass es klappt. -> Ich war überzeugt, dass es klappt.
+- Ich bin sicher, dass sie die richtige Wahl getroffen haben. -> Ich war sicher, dass sie die richtige Wahl getroffen haben.
+- Ich will damit sagen, dass wir mehr Zeit brauchen. -> Ich wollte damit sagen, dass wir mehr Zeit brauchen.
+- Ich glaube, er wohnt in Hamburg. -> Ich glaubte, er wohnt in Hamburg.
+- Ich finde, der Abend war zu kurz. -> Ich fand, der Abend war zu kurz.
+
+---
+# Übung 6: Schnelle Reaktionsübung (Frage → Spontane Antwort). Antworten Sie sofort mit dem genannten Redemittel in Klammern.
+
+- Hat dir der Vortrag gefallen? (Ich habe den Eindruck, dass …) -> Ich habe den Eindruck, dass der Vortrag viele gute Punkte hatte.
+- Schaffen wir den Weg in zwanzig Minuten? (Ich bin sicher, dass …) -> Ich bin sicher, dass wir den Weg in zwanzig Minuten schaffen.
+- Sollten wir das sofort erledigen? (Meiner Meinung nach …) -> Meiner Meinung nach sollten wir das sofort erledigen.
+- Wie siehst du die aktuelle Entwicklung? (Ich bin der Auffassung, dass …) -> Ich bin der Auffassung, dass wir vorsichtig bleiben sollten.
+- Wie hast du es bisher erlebt, früh aufzustehen? (Ich habe die Erfahrung gemacht, dass …) -> Ich habe die Erfahrung gemacht, dass ich morgens am konzentriertesten bin.
+- Bist du gegen den Vorschlag? (Ich will damit sagen, dass …) -> Ich will damit sagen, dass wir die Details noch einmal prüfen müssen.
+- Lohnt sich der Aufwand wirklich? (Ich bin überzeugt, dass …) -> Ich bin überzeugt, dass sich der Aufwand langfristig lohnt.
+- Kommt morgen noch Regen? (Ich glaube, …) -> Ich glaube, es bleibt morgen trocken.
+- Wie findest du die neue Lösung? (Ich finde, …) -> Ich finde, sie ist deutlich einfacher als die alte.
+- Braucht man dafür wirklich so viel Geduld? (Meiner Ansicht nach …) -> Meiner Ansicht nach braucht man dafür sehr viel Geduld.
+- Denkst du, die Diskussion war sinnvoll? (Ich bin der Meinung, dass …) -> Ich bin der Meinung, dass die Diskussion sehr wichtig war.

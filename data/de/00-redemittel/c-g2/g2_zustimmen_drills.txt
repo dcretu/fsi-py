@@ -1,0 +1,79 @@
+lang: de
+type: drill
+
+# Nachsprechen. Wiederhole den Satz.
+= Ich stimme dir zu. -> Ich stimme dir zu.
+Du hast recht. -> Du hast recht.
+Ich bin deiner Meinung. -> Ich bin deiner Meinung.
+Ich teile deine Meinung. -> Ich teile deine Meinung.
+Ich denke, das stimmt. -> Ich denke, das stimmt.
+Damit bin ich einverstanden. -> Damit bin ich einverstanden.
+
+---
+
+# Zustimmen. Ersetze die Person.
+= Anna. -> Ich stimme Anna zu.
+Er. -> Ich stimme ihm zu.
+Sie, eine Frau. -> Ich stimme ihr zu.
+Ihr. -> Ich stimme euch zu.
+Der Chef. -> Ich stimme dem Chef zu.
+Die Kollegin. -> Ich stimme der Kollegin zu.
+Die Kollegen. -> Ich stimme den Kollegen zu.
+Du. -> Ich stimme dir zu.
+
+---
+
+# Recht haben. Ersetze die Person.
+= Tom. -> Tom hat recht.
+Du. -> Du hast recht.
+Er. -> Er hat recht.
+Ihr. -> Ihr habt recht.
+Die Kollegen. -> Die Kollegen haben recht.
+Ich glaube, du. -> Ich glaube, du hast recht.
+
+---
+
+# Meinung. Ersetze die Person.
+= Er. -> Ich bin seiner Meinung.
+Du. -> Ich bin deiner Meinung.
+Sie, eine Frau. -> Ich bin ihrer Meinung.
+Ihr. -> Ich bin eurer Meinung.
+Die Kollegen. -> Ich bin ihrer Meinung.
+
+---
+
+# Teilen. Ersetze das Wort.
+= Die Ansicht. -> Ich teile deine Ansicht.
+Die Meinung. -> Ich teile deine Meinung.
+Die Sorge. -> Ich teile deine Sorge.
+Der Eindruck. -> Ich teile deinen Eindruck.
+Der Standpunkt. -> Ich teile deinen Standpunkt.
+Das Gefühl. -> Ich teile dein Gefühl.
+
+---
+
+# Beginne mit: Ich denke.
+= Das stimmt. -> Ich denke, das stimmt.
+Das passt. -> Ich denke, das passt.
+Anna hat recht. -> Ich denke, Anna hat recht.
+Das ist eine gute Idee. -> Ich denke, das ist eine gute Idee.
+Wir können das so machen. -> Ich denke, wir können das so machen.
+
+---
+
+# Einverstanden. Begründe mit: denn.
+= Der Plan ist realistisch. -> Damit bin ich einverstanden, denn der Plan ist realistisch.
+Das spart Zeit. -> Damit bin ich einverstanden, denn das spart Zeit.
+Wir haben genug Zeit. -> Damit bin ich einverstanden, denn wir haben genug Zeit.
+Es kostet nicht viel. -> Damit bin ich einverstanden, denn es kostet nicht viel.
+Alle können mitmachen. -> Damit bin ich einverstanden, denn alle können mitmachen.
+
+---
+
+# Stimme zu, mit dem Stichwort.
+= Das Meeting war zu lang. Recht. -> Du hast recht.
+Homeoffice spart Zeit. Zustimmen. -> Ich stimme dir zu.
+Wir brauchen mehr Pausen. Meinung sein. -> Ich bin deiner Meinung.
+Das neue System ist kompliziert. Teilen. -> Ich teile deine Meinung.
+Der Zug ist bequemer. Denken. -> Ich denke, das stimmt.
+Wir treffen uns am Montag. Einverstanden. -> Damit bin ich einverstanden.

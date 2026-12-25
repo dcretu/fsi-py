@@ -1,0 +1,83 @@
+lang: de
+type: drill
+
+# Nachsprechen. Wiederhole den Satz.
+= Würdest du das bitte genauer erklären? -> Würdest du das bitte genauer erklären?
+Ich habe dich nicht ganz verstanden. -> Ich habe dich nicht ganz verstanden.
+Kannst du ein Beispiel geben? -> Kannst du ein Beispiel geben?
+Ich bin nicht sicher, ob ich dich richtig verstanden habe. -> Ich bin nicht sicher, ob ich dich richtig verstanden habe.
+Du sagtest vorhin etwas über die Kosten. -> Du sagtest vorhin etwas über die Kosten.
+Würdest du das bitte erklären? -> Würdest du das bitte erklären?
+
+---
+
+# Bitte um eine Erklärung. Ersetze die Person.
+= Sie, höflich. -> Würden Sie das bitte genauer erklären?
+Ihr. -> Würdet ihr das bitte genauer erklären?
+Du. -> Würdest du das bitte genauer erklären?
+Er. -> Würde er das bitte genauer erklären?
+
+---
+
+# Nicht verstanden. Ersetze die Person.
+= Sie, höflich. -> Ich habe Sie nicht ganz verstanden.
+Du. -> Ich habe dich nicht ganz verstanden.
+Ihr. -> Ich habe euch nicht ganz verstanden.
+Er. -> Ich habe ihn nicht ganz verstanden.
+Die Kollegin. -> Ich habe die Kollegin nicht ganz verstanden.
+Der Chef. -> Ich habe den Chef nicht ganz verstanden.
+
+---
+
+# Bitte um mehr. Ersetze das Wort.
+= Ein Beispiel. -> Kannst du ein Beispiel geben?
+Eine Erklärung. -> Kannst du eine Erklärung geben?
+Ein Überblick. -> Kannst du einen Überblick geben?
+Ein Tipp. -> Kannst du einen Tipp geben?
+Mehr Informationen. -> Kannst du mehr Informationen geben?
+
+---
+
+# Nicht sicher. Ersetze die Person.
+= Sie, höflich. -> Ich bin nicht sicher, ob ich Sie richtig verstanden habe.
+Ihr. -> Ich bin nicht sicher, ob ich euch richtig verstanden habe.
+Er. -> Ich bin nicht sicher, ob ich ihn richtig verstanden habe.
+Sie, eine Frau. -> Ich bin nicht sicher, ob ich sie richtig verstanden habe.
+Du. -> Ich bin nicht sicher, ob ich dich richtig verstanden habe.
+
+---
+
+# Frag nach. Beginne mit: Meinst du, dass. Das Verb steht am Ende.
+= Der Plan ist zu teuer. -> Meinst du, dass der Plan zu teuer ist?
+Wir haben zu wenig Zeit. -> Meinst du, dass wir zu wenig Zeit haben?
+Wir sollten früher anfangen. -> Meinst du, dass wir früher anfangen sollten?
+Der Kunde hat abgesagt. -> Meinst du, dass der Kunde abgesagt hat?
+Die Besprechung fällt aus. -> Meinst du, dass die Besprechung ausfällt?
+Man kann das anders lösen. -> Meinst du, dass man das anders lösen kann?
+
+---
+
+# Greif etwas auf. Beginne mit: Du sagtest vorhin, dass.
+= Das Projekt ist in Gefahr. -> Du sagtest vorhin, dass das Projekt in Gefahr ist.
+Die Frist ist zu knapp. -> Du sagtest vorhin, dass die Frist zu knapp ist.
+Du hast eine andere Idee. -> Du sagtest vorhin, dass du eine andere Idee hast.
+Wir müssen Geld sparen. -> Du sagtest vorhin, dass wir Geld sparen müssen.
+Das System wird nächste Woche umgestellt. -> Du sagtest vorhin, dass das System nächste Woche umgestellt wird.
+
+---
+
+# Höflich. Sag es mit Sie.
+= Kannst du ein Beispiel geben? -> Können Sie ein Beispiel geben?
+Würdest du das bitte erklären? -> Würden Sie das bitte erklären?
+Meinst du das ernst? -> Meinen Sie das ernst?
+Du sagtest vorhin etwas anderes. -> Sie sagten vorhin etwas anderes.
+Ich habe dich nicht ganz verstanden. -> Ich habe Sie nicht ganz verstanden.
+
+---
+
+# Reagiere mit dem Stichwort.
+= Wir müssen agiler werden. Erklären. -> Würdest du das bitte genauer erklären?
+Das hat viele Vorteile. Beispiel. -> Kannst du ein Beispiel geben?
+Also, eher nicht so, aber irgendwie schon. Nicht sicher. -> Ich bin nicht sicher, ob ich dich richtig verstanden habe.
+Freitags ist hier niemand. Meinen. -> Meinst du, dass freitags hier niemand ist?
+Die Zahlen sind problematisch. Vorhin. -> Du sagtest vorhin, dass die Zahlen problematisch sind. Würdest du das bitte erklären?

@@ -1,0 +1,69 @@
+lang: de
+type: drill
+
+# Übung 1: Register-Transformation (Informell zu formell und differenziert).
+
+- Würdest du das bitte genauer erklären? -> Wären Sie so freundlich, diesen Punkt etwas näher zu erläutern?
+- Ich habe dich nicht ganz verstanden. Kannst du ein Beispiel geben? -> Ich konnte Ihren Ausführungen nicht ganz folgen. Könnten Sie das an einem konkreten Beispiel veranschaulichen?
+- Ich bin nicht sicher, ob ich dich richtig verstanden habe. -> Ich bin mir nicht sicher, ob ich Ihre Aussage korrekt erfasst habe.
+- Meinst du, dass wir das verschieben sollten? -> Verstehe ich Sie richtig, dass Sie eine Verschiebung vorschlagen?
+- Du sagtest vorhin, das sei zu riskant. Würdest du das bitte erklären? -> Sie erwähnten vorhin, dass dieses Vorgehen zu riskant sei. Könnten Sie das näher begründen?
+- Kannst du mir das noch einmal anders sagen? -> Würden Sie das bitte noch einmal etwas anders formulieren?
+
+---
+# Übung 2: Paraphrasierungs-Transformation (Aussage zu kontrollierter Nachfrage).
+
+= Muster A. Ich bin nicht sicher, ob ich dich richtig verstanden habe. Meinst du, dass ...
+- Wir sollten das Treffen absagen. -> Ich bin nicht sicher, ob ich dich richtig verstanden habe. Meinst du, dass wir das Treffen absagen sollten?
+- Die Kosten werden im nächsten Jahr steigen. -> Ich bin nicht sicher, ob ich dich richtig verstanden habe. Meinst du, dass die Kosten im nächsten Jahr steigen werden?
+- Wir brauchen dafür eine komplett neue Strategie. -> Ich bin nicht sicher, ob ich dich richtig verstanden habe. Meinst du, dass wir dafür eine komplett neue Strategie brauchen?
+- Die Regelung gilt nur für neue Verträge. -> Ich bin nicht sicher, ob ich dich richtig verstanden habe. Meinst du, dass die Regelung nur für neue Verträge gilt?
+
+= Muster B. Meinst du damit, dass ...
+- Die Vorbereitung hat uns diesmal gerettet. -> Meinst du damit, dass wir ohne die Vorbereitung gescheitert wären?
+- Wir sollten weniger Zeit in Details stecken. -> Meinst du damit, dass wir uns auf das Wesentliche konzentrieren sollten?
+- Der Vorschlag klingt besser, als er ist. -> Meinst du damit, dass der Vorschlag in der Praxis nicht funktioniert?
+- Das Tempo ist für viele zu hoch. -> Meinst du damit, dass wir einen Gang herunterschalten müssen?
+
+---
+# Übung 3: Rückbezugs-Transformation (Vorherige Aussage aufgreifen). Greifen Sie den genannten Punkt mit "Du sagtest vorhin ..." auf und bitten Sie um eine Erklärung.
+
+= Muster A. Du sagtest vorhin, dass ... Würdest du das bitte erklären?
+- Das Ergebnis ist nicht eindeutig. -> Du sagtest vorhin, dass das Ergebnis nicht eindeutig ist. Würdest du das bitte erklären?
+- Wir haben das falsche Problem gelöst. -> Du sagtest vorhin, dass wir das falsche Problem gelöst haben. Würdest du das bitte erklären?
+- Ein Kompromiss hilft hier nicht weiter. -> Du sagtest vorhin, dass ein Kompromiss hier nicht weiterhilft. Würdest du das bitte erklären?
+- Die Frist lässt sich kaum einhalten. -> Du sagtest vorhin, dass sich die Frist kaum einhalten lässt. Würdest du das bitte erklären?
+
+= Muster B. Du sagtest vorhin, ... (mit Hauptsatz oder Konjunktiv 1). Würdest du das bitte genauer erklären?
+- Der Ansatz hat einen Haken. -> Du sagtest vorhin, der Ansatz habe einen Haken. Würdest du das bitte genauer erklären?
+- Die Zahlen widersprechen sich. -> Du sagtest vorhin, die Zahlen widersprechen sich. Würdest du das bitte genauer erklären?
+- Der Zeitpunkt ist ungünstig. -> Du sagtest vorhin, der Zeitpunkt sei ungünstig. Würdest du das bitte genauer erklären?
+- Wir müssen umdenken. -> Du sagtest vorhin, wir müssen umdenken. Würdest du das bitte genauer erklären?
+
+---
+# Übung 4: Beispiel- und Konkretisierungs-Transformation (Abstrakte Aussage zu gezielter Nachfrage). Reagieren Sie auf die zu allgemeine Aussage und fordern Sie ein Beispiel oder eine Präzisierung an.
+
+- Die Kommunikation muss besser werden. (Beispiel) -> Ich habe dich nicht ganz verstanden. Kannst du ein Beispiel geben, wo die Kommunikation bisher nicht funktioniert hat?
+- Diese Methode ist viel effizienter. (Erklärung) -> Würdest du das bitte genauer erklären? Was genau macht diese Methode effizienter?
+- Wir sollten flexibler reagieren. (Beispiel) -> Ich habe dich nicht ganz verstanden. Kannst du ein Beispiel geben, wie wir flexibler reagieren könnten?
+- Die Bedingungen haben sich geändert. (Erklärung) -> Würdest du das bitte genauer erklären? Welche Bedingungen haben sich konkret geändert?
+- Das führt oft zu Missverständnissen. (Beispiel) -> Ich habe dich nicht ganz verstanden. Kannst du ein Beispiel für ein solches Missverständnis geben?
+- Der Plan hat deutliche Schwächen. (Erklärung) -> Würdest du das bitte genauer erklären? Welche Schwächen siehst du konkret?
+
+---
+# Übung 5: Zeitformen- und Indirekt-Transformation (Direkte Frage zu indirekter Wiedergabe). Berichten Sie über Ihre Nachfrage in der Vergangenheit.
+
+- Würdest du das bitte genauer erklären? -> Ich habe dich gebeten, das genauer zu erklären.
+- Ich habe dich nicht ganz verstanden. Kannst du ein Beispiel geben? -> Ich sagte dir, dass ich dich nicht ganz verstanden habe, und bat um ein Beispiel.
+- Ich bin nicht sicher, ob ich dich richtig verstanden habe. -> Ich war mir nicht sicher, ob ich dich richtig verstanden hatte.
+- Meinst du, dass das funktioniert? -> Ich wollte wissen, ob du meinst, dass das funktioniert.
+- Du sagtest vorhin, das sei falsch. Würdest du das bitte erklären? -> Ich erinnerte dich an deine Aussage von vorhin und bat dich, sie zu erklären.
+
+---
+# Übung 6: Schnelle Reaktionsübung (Unklare Aussage zu spontaner Nachfrage).
+
+- Das ganze Verfahren ist eigentlich überflüssig. (Du sagtest vorhin ...) -> Du sagtest vorhin, das ganze Verfahren sei überflüssig. Würdest du das bitte erklären?
+- Wir sollten alles noch einmal von vorn beginnen. (Ich bin nicht sicher, ob ...) -> Ich bin nicht sicher, ob ich dich richtig verstanden habe. Sollen wir wirklich alles verwerfen?
+- Man muss das zwischen den Zeilen lesen. (Ich habe dich nicht ganz verstanden ...) -> Ich habe dich nicht ganz verstanden. Kannst du ein Beispiel geben?
+- In Zukunft wird das alles viel einfacher. (Würdest du das bitte ...) -> Würdest du das bitte genauer erklären? Warum denkst du das?
+- Eigentlich liegt das Problem ganz woanders. (Meinst du, dass ...) -> Meinst du, dass wir bisher die falschen Ursachen untersucht haben?

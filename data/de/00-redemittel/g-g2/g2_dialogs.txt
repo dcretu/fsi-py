@@ -1,0 +1,21 @@
+lang: de
+type: dialog
+
+# Dialog 1: Volle Zustimmung und Begründung.
+
+- Ich finde, wir sollten uns für das Treffen besser vorbereiten.
+- Da hast du recht. Beim letzten Mal haben wir zu viel Zeit verloren.
+- Außerdem sollten wir die wichtigsten Punkte vorher aufschreiben.
+- Ich stimme dir vollkommen zu. Das macht das Gespräch viel klarer.
+- Und wir sollten nach einer Stunde eine kurze Pause machen.
+- Damit bin ich einverstanden, denn dann bleiben alle konzentriert.
+
+---
+# Dialog 2: Zustimmung im Vergleich zu vorsichtigem Widerspruch.
+
+- Meiner Meinung nach ist der öffentliche Nahverkehr in dieser Stadt sehr zuverlässig.
+- Ich denke, das stimmt im Zentrum. Am Stadtrand ist es aber oft schwierig.
+- Ja, da bin ich deiner Meinung. Die Verbindungen am Abend könnten besser sein.
+- Genau, und die Preise sind in den letzten Jahren stark gestiegen.
+- Ich teile deine Meinung, aber im Vergleich zum Auto ist es trotzdem oft entspannter.
+- Damit bin ich einverstanden, denn man muss keinen Parkplatz suchen.

@@ -1,0 +1,40 @@
+lang: de
+type: dialog
+
+# Die neue Software
+- Die neue Software macht vieles einfacher.
+- Würdest du das bitte genauer erklären?
+- Man muss die Daten nur noch einmal eingeben.
+- Meinst du, dass wir dadurch Zeit sparen?
+
+---
+
+# Das Projekt
+- Wir sollten das Projekt anders angehen.
+- Ich habe dich nicht ganz verstanden. Kannst du ein Beispiel geben?
+- Zum Beispiel könnten wir zuerst die Kunden fragen.
+- Meinst du, dass wir eine Umfrage machen sollten?
+
+---
+
+# Der Termin
+- Freitag geht, aber eigentlich auch wieder nicht.
+- Ich bin nicht sicher, ob ich dich richtig verstanden habe.
+- Am Vormittag kann ich, am Nachmittag nicht.
+- Meinst du, dass wir uns um neun treffen können?
+
+---
+
+# Das Budget
+- Dann können wir jetzt über die Werbung sprechen.
+- Du sagtest vorhin, dass das Budget knapp ist. Würdest du das bitte erklären?
+- Wir haben schon fast alles für die Messe ausgegeben.
+- Meinst du, dass wir bei der Werbung sparen müssen?
+
+---
+
+# Im Deutschkurs
+- Dieses Wort benutzt man nur umgangssprachlich.
+- Kannst du ein Beispiel geben?
+- Unter Freunden sagt man es oft, in einer E-Mail eher nicht.
+- Meinst du, dass es unhöflich klingt?

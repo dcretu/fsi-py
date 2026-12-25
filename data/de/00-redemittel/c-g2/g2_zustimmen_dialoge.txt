@@ -1,0 +1,48 @@
+lang: de
+type: dialog
+
+# Die Mittagspause
+- Die Mittagspause ist viel zu kurz.
+- Ich stimme dir zu.
+- Eine Stunde wäre besser.
+- Ich bin deiner Meinung.
+
+---
+
+# Das Meeting
+- Das Meeting dauert immer zu lange.
+- Du hast recht.
+- Dreißig Minuten reichen völlig.
+- Ich denke, das stimmt.
+
+---
+
+# Homeoffice
+- Zu Hause kann ich mich besser konzentrieren.
+- Ich teile deine Meinung.
+- Zwei Tage Homeoffice wären ideal.
+- Damit bin ich einverstanden, denn so bleibt auch Zeit für das Team.
+
+---
+
+# Der Termin
+- Wir sollten den Termin auf Freitag verschieben.
+- Damit bin ich einverstanden, denn am Donnerstag habe ich keine Zeit.
+- Freitag passt sicher allen besser.
+- Ich denke, das stimmt.
+
+---
+
+# Die Kaffeemaschine
+- Wir brauchen eine neue Kaffeemaschine.
+- Du hast recht. Die alte ist ständig kaputt.
+- Jeder zahlt zehn Euro.
+- Damit bin ich einverstanden, denn das ist nicht viel.
+
+---
+
+# Der Urlaub
+- Im August ist es am Meer zu voll.
+- Ich stimme dir zu.
+- Im September ist es ruhiger und billiger.
+- Ich bin ganz deiner Meinung.

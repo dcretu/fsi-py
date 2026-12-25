@@ -1,0 +1,82 @@
+lang: de
+type: drill
+
+# Übung 1: Zeitformen-Transformation (Gegenwart zu Vergangenheit).
+
+- Ich stimme dir zu. -> Ich habe dir zugestimmt.
+- Du hast recht. -> Du hattest recht.
+- Ich bin deiner Meinung. -> Ich war deiner Meinung.
+- Ich teile deine Meinung. -> Ich habe deine Meinung geteilt.
+- Ich denke, das stimmt. -> Ich dachte, das stimmt.
+- Damit bin ich einverstanden. -> Damit war ich einverstanden.
+
+---
+# Übung 2: Begründungs-Substitution (Feste Struktur, neue Aussage).
+
+= Muster A. Damit bin ich einverstanden, denn ...
+- Es spart viel Zeit. -> Damit bin ich einverstanden, denn es spart viel Zeit.
+- Der Plan ist realistisch. -> Damit bin ich einverstanden, denn der Plan ist realistisch.
+- Wir haben keine bessere Alternative. -> Damit bin ich einverstanden, denn wir haben keine bessere Alternative.
+- Alle profitieren davon. -> Damit bin ich einverstanden, denn alle profitieren davon.
+
+= Muster B. Ich stimme dir zu, denn ...
+- Das Problem wird immer größer. -> Ich stimme dir zu, denn das Problem wird immer größer.
+- Wir brauchen mehr Geduld. -> Ich stimme dir zu, denn wir brauchen mehr Geduld.
+- Die Lösung ist einfach und klar. -> Ich stimme dir zu, denn die Lösung ist einfach und klar.
+
+= Muster C. Du hast recht, weil ...
+- Man kann nicht alles allein schaffen. -> Du hast recht, weil man nicht alles allein schaffen kann.
+- Eine gute Vorbereitung sehr wichtig ist. -> Du hast recht, weil eine gute Vorbereitung sehr wichtig ist.
+- Die Zeit sonst nicht ausreicht. -> Du hast recht, weil die Zeit sonst nicht ausreicht.
+
+---
+# Übung 3: Schnelle Reaktionsübung (Aussage zu spontaner Reaktion).
+
+- Wir sollten früher losfahren. (Ich stimme dir zu.) -> Ich stimme dir zu, wir sollten früher losfahren.
+- Diese Aufgabe dauert länger als gedacht. (Du hast recht.) -> Du hast recht, sie dauert länger als gedacht.
+- Pausen verbessern die Konzentration. (Ich bin deiner Meinung.) -> Ich bin deiner Meinung, Pausen verbessern die Konzentration.
+- Die Stadt braucht mehr Grünflächen. (Ich teile deine Meinung.) -> Ich teile deine Meinung, die Stadt braucht mehr Grünflächen.
+- Das Wetter bleibt heute trocken. (Ich denke, das stimmt.) -> Ich denke, das stimmt, es bleibt trocken.
+- Lass uns das morgen noch einmal besprechen. (Damit bin ich einverstanden, denn ...) -> Damit bin ich einverstanden, denn heute haben wir zu wenig Zeit.
+
+---
+# Übung 4: Nuancen-Transformation (Neutral zu stark oder eingeschränkt).
+
+= Muster A. Starke Zustimmung (vollkommen, uneingeschränkt, absolut, voll und ganz)
+- Ich stimme dir zu, dass wir mehr Zeit brauchen. -> Ich stimme dir voll und ganz zu, dass wir mehr Zeit brauchen.
+- Du hast recht, diese Lösung ist zu kompliziert. -> Du hast absolut recht, diese Lösung ist zu kompliziert.
+- Ich bin deiner Meinung, was die Kosten betrifft. -> Ich bin uneingeschränkt deiner Meinung, was die Kosten betrifft.
+- Ich teile deine Meinung in dieser Frage. -> Ich teile deine Meinung in dieser Frage vollkommen.
+- Damit bin ich einverstanden, denn es ist fair. -> Damit bin ich uneingeschränkt einverstanden, denn es ist fair.
+
+= Muster B. Eingeschränkte Zustimmung (teilweise, im Großen und Ganzen, grundsätzlich, nur bedingt)
+- Ich stimme dir zu, dass wir schneller arbeiten müssen. -> Ich stimme dir grundsätzlich zu, dass wir schneller arbeiten müssen.
+- Du hast recht, der Ansatz hat Vorteile. -> Du hast im Großen und Ganzen recht, der Ansatz hat Vorteile.
+- Ich bin deiner Meinung, dass das Risiko hoch ist. -> Ich bin nur bedingt deiner Meinung, dass das Risiko hoch ist.
+- Ich teile deine Meinung zu diesem Vorschlag. -> Ich teile deine Meinung zu diesem Vorschlag nur teilweise.
+- Ich denke, das stimmt für die meisten Fälle. -> Ich denke, das stimmt im Großen und Ganzen für die meisten Fälle.
+
+---
+# Übung 5: Register-Transformation (Informell zu formell und differenziert).
+
+- Ich stimme dir zu, das ist ein guter Plan. -> Ich stimme Ihnen vollkommen zu, dass es sich hier um einen durchdachten Plan handelt.
+- Du hast recht, wir müssen aufpassen. -> Sie haben durchaus recht, dass wir in diesem Punkt vorsichtig sein müssen.
+- Ich bin deiner Meinung, das bringt nichts. -> Ich bin ganz Ihrer Meinung, dass dieses Vorgehen nicht zielführend ist.
+- Ich teile deine Meinung, das dauert zu lange. -> Ich teile Ihre Auffassung, dass der Prozess unnötig viel Zeit in Anspruch nimmt.
+- Ich denke, das stimmt nicht so ganz. -> Ich habe den Eindruck, dass diese Darstellung nicht vollständig zutrifft.
+- Damit bin ich einverstanden, weil es hilft. -> Damit bin ich einverstanden, denn diese Maßnahme erleichtert die Arbeit erheblich.
+
+---
+# Übung 6: Diplomatischer Widerspruch (Zustimmung zu differenziertem Einwand).
+
+- Ich stimme dir zu, dass der Plan gut ist. (Zeitaufwand) -> Ich stimme dir zwar zu, dass der Plan gut ist, aber der Zeitaufwand ist zu hoch.
+- Du hast recht, dass wir sparen müssen. (Qualität) -> Du hast grundsätzlich recht, dass wir sparen müssen, allerdings darf die Qualität nicht leiden.
+- Ich bin deiner Meinung, dass das Thema wichtig ist. (Priorität) -> Ich bin zwar deiner Meinung, dass das Thema wichtig ist, jedoch hat es momentan keine Priorität.
+- Ich teile deine Meinung, dass wir handeln sollten. (Vorbereitung) -> Ich teile deine Meinung im Prinzip, aber wir sollten nichts ohne gute Vorbereitung entscheiden.
+- Ich denke, das stimmt für viele Fälle. (Ausnahme) -> Ich denke, das stimmt im Großen und Ganzen, nur in diesem speziellen Fall sehe ich es anders.
+- Damit bin ich einverstanden, weil es einfach ist. (Risiko) -> Damit bin ich nicht ganz einverstanden, denn die einfachste Lösung birgt hier zu große Risiken.
+- Ich stimme Ihnen zu, dass wir schneller werden müssen. (Sorgfalt) -> Ich stimme Ihnen teilweise zu, dass wir schneller werden müssen, doch die Sorgfalt bleibt entscheidend.
+- Sie haben recht, dass diese Regelung klar ist. (Flexibilität) -> Sie haben recht, dass diese Regelung klar ist, andererseits fehlt uns damit die nötige Flexibilität.
+
+---
+
